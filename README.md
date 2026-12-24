@@ -1,6 +1,6 @@
 <div align="center">
    
-# hii, i'm Hx6H! :P
+# hii, i'm Hx6H! :3
 
 [portfolio](https://tomasek.site) · [tg](https://t.me/hx66h) · [repos](https://github.com/hx6h?tab=repositories)
 
@@ -9,16 +9,16 @@
 ---
 
 ## who am i
-- I actually like touching grass
-- I dualboot NixOS and Windows11 with my custom playbook
-- Using AI because I'm lazy asf
-- I do discord bots, minecraft plugins (and resource packs) and web apps
-- Networking, System Admin, Linux enthusiast
+- i actually like touching grass
+- i use nixos
+- using AI cuz im lazy asf
+- i do discord bots, minecraft plugins (and resource packs) and web apps
+- networking, system admin, linux enthusiast
 
 ---
 
 ## working on
-- **Nothing much** - I'm more focused on myself irl, but I'm still open to new projects
+- **nothing** - focused to myself irl but still open to new projects
 
 ---
 
@@ -35,6 +35,6 @@
 ## hmu
 
 - **E-mail:** [hx6h@proton.me](mailto:hx6h@proton.me)
-- **Telegram:** [hx66h](https://t.me/hx66h)
+- **Telegram:** [hx66h](https://t.me/spoiledromance)
 
 </div>
